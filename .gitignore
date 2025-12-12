@@ -1,0 +1,25 @@
+# Markdown файлы
+*.md
+
+# Исполняемые файлы
+server
+client
+
+# Объектные файлы
+*.o
+*.obj
+
+# Временные FIFO каналы
+/tmp/game_server_main
+/tmp/client_*
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
